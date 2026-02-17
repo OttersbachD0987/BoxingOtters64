@@ -25,7 +25,6 @@
       ]
     },
     "sdl3-ttf",
-    "platform-folders",
-    "json5-parser"
+    "platform-folders"
   ]
 }
